@@ -1,0 +1,18 @@
+[global]
+keyboard = "en-us"
+country = "br"
+fqdn = "pve.lab.local"
+mailto = "admin@lab.local"
+timezone = "America/Sao_Paulo"
+root-password = "Pve@Lab123"
+root-ssh-keys = [
+    "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAICCJyVPrkMkj5IZvkf55jnOvViZUGPUG7RhbIQ9TyEZ3 paulomvbumba@gmail.com"
+]
+reboot-mode = "reboot"
+
+[network]
+source = "from-dhcp"
+
+[disk-setup]
+filesystem = "ext4"
+disk-list = ["vda"]

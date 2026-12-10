@@ -1,0 +1,7 @@
+proxmox_endpoint   = "https://192.168.122.246:8006/"
+proxmox_api_token  = "root@pam!terraform=5f1e365d-27bf-4baf-a18b-ad69bcccde4c"
+proxmox_node       = "lab"
+datastore_id       = "local-lvm"
+ssh_public_key     = "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAICCJyVPrkMkj5IZvkf55jnOvViZUGPUG7RhbIQ9TyEZ3"
+vm_password        = "Vm@Lab123"
+template_node = "lab"

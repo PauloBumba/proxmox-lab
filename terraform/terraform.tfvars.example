@@ -1,0 +1,15 @@
+# Copie para terraform.tfvars e preencha
+proxmox_endpoint   = "https://192.168.1.10:8006/"
+proxmox_api_token  = "root@pam!terraform=xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx"
+proxmox_node       = "pve"
+datastore_id       = "local-lvm"
+ssh_public_key     = "ssh-ed25519 AAAA... user@host"
+vm_password        = "Lab@ChangeMe123"
+
+networks = {
+  management = 10
+  servers    = 20
+  databases  = 30
+  windows    = 40
+  monitor    = 50
+}
